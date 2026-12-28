@@ -13,10 +13,10 @@ You need a Mac with **Apple silicon** and **macOS 14 or newer**. 16 GB of memory
 It's about 2 GB to download. Paste this into Terminal:
 
 ```sh
-curl -fsSL https://gitjutsu.com/get | sh
+curl -fsSL https://github.com/shawnla90/gitjutsu-game/releases/download/v0.10/get | sh
 ```
 
-[Read the script first](https://gitjutsu.com/get), it takes a minute. It gets the game from the [releases](../../releases) of this repository, checks it, puts it into Applications and opens it. No password, nothing in the background. If your Mac warns you about pasting, that's a good habit of your Mac.
+[Read the script first](https://github.com/shawnla90/gitjutsu-game/releases/download/v0.10/get), it takes a minute. It gets the game from the [releases](../../releases) of this repository, checks it, puts it into Applications and opens it. No password, nothing in the background. If your Mac warns you about pasting, that's a good habit of your Mac.
 
 Rather click? Take `GITJUTSU.tar.xz` from the [releases](../../releases), double-click it, drag the game to Applications and open it. Apple hasn't checked it, so your Mac says **"GITJUTSU" Not Opened**. Press **Done**, not Move to Trash. Then open **System Settings → Privacy & Security**, scroll down, press **Open Anyway** and type your password. On macOS 14, Control-click the game, choose **Open** and press **Open** again.
 
